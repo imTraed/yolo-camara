@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pt
+camara.txt
+captura*.jpg
+captura*.png
